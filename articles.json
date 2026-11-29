@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": "CF-TRIP-17",
+      "title": "泊車期間架車畀人撞，返到去先做咩？",
+      "date": "2026-11-29",
+      "excerpt": "返到車場發現車身損毀，先記低泊位同時間，再問管理處點樣保留片段。",
+      "url": "/articles/parked-car-damage-first-steps/",
+      "image": "/assets/carfi-parked-car-damage-first-steps.jpg",
+      "imageAlt": "泊車期間架車畀人撞，返到去先做咩？（情境配圖）",
+      "category": "車保實用資訊"
+    },
+    {
       "id": "CF-TRIP-16",
       "title": "買二手車之前，攞報價要準備咩？",
       "date": "2026-11-28",
