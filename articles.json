@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": "CF-TRIP-18",
+      "title": "自己先畀咗拖車費，收據要留低咩？",
+      "date": "2026-12-04",
+      "excerpt": "自行安排拖車前先確認道路救援條款，已付款就留好收據同聯絡紀錄。",
+      "url": "/articles/towing-receipt-records/",
+      "image": "/assets/carfi-towing-receipt-records.jpg",
+      "imageAlt": "自己先畀咗拖車費，收據要留低咩？（情境配圖）",
+      "category": "車保實用資訊"
+    },
+    {
       "id": "CF-TRIP-17",
       "title": "泊車期間架車畀人撞，返到去先做咩？",
       "date": "2026-11-29",
