@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": "WEB-ENTRY-20261019-01",
+      "title": "網約車駕駛許可證點申請？分清11月30日人牌同2027年車牌",
+      "date": "2026-12-05",
+      "category": "入行準備",
+      "excerpt": "香港網約車人牌11月30日起接受網上申請，車牌計劃2027年初接受申請。分清資格、抽籤及中籤後投保程序，先核對用途與保障生效安排。",
+      "url": "/articles/hong-kong-ride-hailing-driver-requirements/",
+      "image": "/assets/carfi-ride-hailing-driver-permit-application.png",
+      "imageAlt": "網約車申請｜分清人牌・車牌"
+    },
+    {
       "id": "CF-20261205-02",
       "title": "車房話要加修，點樣對返新舊估價？",
       "date": "2026-12-05",
@@ -259,16 +269,6 @@
       "url": "/uber-aig-insurance-hong-kong/",
       "image": "https://static.metricool.com/planner/202610/7479523-file-14935990358398780502.png",
       "imageAlt": "有平台保險，點解仍有法律風險？"
-    },
-    {
-      "id": "WEB-ENTRY-20261019-01",
-      "title": "2026香港網約車入行準備｜你同架車符合資格嗎？",
-      "date": "2026-10-20",
-      "category": "入行準備",
-      "excerpt": "先核對人、車、保險，分清考試課程同許可證要求。",
-      "url": "/articles/hong-kong-ride-hailing-driver-requirements/",
-      "image": "https://static.metricool.com/planner/202610/7479523-file-6321500301471585066.png",
-      "imageAlt": "想做網約車司機？先核對人・車・保險"
     },
     {
       "id": "SEO-20261018-01",
