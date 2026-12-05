@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": "CF-20261205-02",
+      "title": "車房話要加修，點樣對返新舊估價？",
+      "date": "2026-12-05",
+      "category": "車保實用資訊",
+      "excerpt": "車房拆開先發現要加修，分開核對新增項目、差價同工期。",
+      "url": "/articles/compare-supplemental-repair-estimates/",
+      "image": "/assets/carfi-compare-supplemental-repair-estimates.png",
+      "imageAlt": "車房話要加修，點樣對返新舊估價？（情境配圖）"
+    },
+    {
       "id": "CF-20261205-01",
       "title": "續保畀咗錢，仲要等邊份確認？",
       "date": "2026-12-05",
