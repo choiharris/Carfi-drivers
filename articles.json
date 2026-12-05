@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": "CF-20261205-01",
+      "title": "續保畀咗錢，仲要等邊份確認？",
+      "date": "2026-12-05",
+      "category": "車保實用資訊",
+      "excerpt": "交咗續保費，先核實續保確認、正式保險文件同保障生效時間。",
+      "url": "/articles/motor-renewal-confirmation-after-payment/",
+      "image": "/assets/carfi-motor-renewal-confirmation-after-payment.png",
+      "imageAlt": "續保畀咗錢，仲要等邊份確認？（情境配圖）"
+    },
+    {
       "id": "CF-TRIP-18",
       "title": "自己先畀咗拖車費，收據要留低咩？",
       "date": "2026-12-04",
