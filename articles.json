@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": "CF-20261206-04",
+      "title": "借車畀朋友用一日，交匙前要問咩？",
+      "date": "2026-12-06",
+      "category": "車保實用資訊",
+      "excerpt": "借車前核對司機、用車時間、用途同保單條件，問清楚額外墊底費。",
+      "url": "/articles/lend-car-friend-driver-conditions/",
+      "image": "/assets/carfi-lend-car-friend-driver-conditions.png",
+      "imageAlt": "借車畀朋友用一日，交匙前要問咩？（情境配圖）"
+    },
+    {
       "id": "CF-20261206-03",
       "title": "報價有幾項墊底費，應該點比較？",
       "date": "2026-12-06",
