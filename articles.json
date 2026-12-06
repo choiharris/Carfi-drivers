@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "id": "CF-20261206-03",
+      "title": "報價有幾項墊底費，應該點比較？",
+      "date": "2026-12-06",
+      "category": "車保實用資訊",
+      "excerpt": "用同一個司機同事故情境，比較兩份車保報價嘅墊底費同適用條件。",
+      "url": "/articles/compare-motor-insurance-excesses/",
+      "image": "/assets/carfi-compare-motor-insurance-excesses.png",
+      "imageAlt": "報價有幾項墊底費，應該點比較？（情境配圖）"
+    },
+    {
       "id": "WEB-ENTRY-20261019-01",
       "title": "網約車駕駛許可證點申請？分清11月30日人牌同2027年車牌",
       "date": "2026-12-05",
