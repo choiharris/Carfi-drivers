@@ -2,6 +2,71 @@
 // No client parameter can override the server publication clock.
 const SCHEDULED = [
   {
+    "id": "CF-20261208-01",
+    "title": "暴雨後架車浸過水，報車保前要記低咩？",
+    "date": "2026-12-08",
+    "publishAt": "2026-12-08T09:00:00+08:00",
+    "category": "車保實用資訊",
+    "excerpt": "大雨後記低發現時間、泊車位置同水痕，再問清楚檢查同移車安排。",
+    "url": "/articles/motor-insurance-water-ingress-records/",
+    "image": "/assets/carfi-motor-insurance-water-ingress-records.png",
+    "imageAlt": "暴雨後架車浸過水，報車保前要記低咩？（情境配圖）",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "id": "CF-20261209-02",
+    "title": "唔見咗車匙，要問車保邊幾樣？",
+    "date": "2026-12-09",
+    "publishAt": "2026-12-09T09:00:00+08:00",
+    "category": "車保實用資訊",
+    "excerpt": "補配智能車匙前，分開核對報價項目同車保所需文件。",
+    "url": "/articles/lost-car-key-insurance-questions/",
+    "image": "/assets/carfi-lost-car-key-insurance-questions.png",
+    "imageAlt": "唔見咗車匙，要問車保邊幾樣？（情境配圖）",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "id": "CF-20261210-03",
+    "title": "撞車後收到對方追討信，交畀邊個跟進？",
+    "date": "2026-12-10",
+    "publishAt": "2026-12-10T09:00:00+08:00",
+    "category": "車保實用資訊",
+    "excerpt": "收到追討信後，保留附件同回覆限期，盡快向保險公司確認跟進安排。",
+    "url": "/articles/motor-claim-third-party-demand-letter/",
+    "image": "/assets/carfi-motor-claim-third-party-demand-letter.png",
+    "imageAlt": "撞車後收到對方追討信，交畀邊個跟進？（情境配圖）",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "id": "CF-20261211-04",
+    "title": "交架車畀車房過夜，入廠單要寫低咩？",
+    "date": "2026-12-11",
+    "publishAt": "2026-12-11T09:00:00+08:00",
+    "category": "車保實用資訊",
+    "excerpt": "交車匙前同車房對清楚里數、花痕同配件，取車時用入廠單覆核。",
+    "url": "/articles/garage-vehicle-intake-records/",
+    "image": "/assets/carfi-garage-vehicle-intake-records.png",
+    "imageAlt": "交架車畀車房過夜，入廠單要寫低咩？（情境配圖）",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "id": "CF-20261212-05",
+    "title": "賣咗架車，舊車保要點樣收尾？",
+    "date": "2026-12-12",
+    "publishAt": "2026-12-12T09:00:00+08:00",
+    "category": "車保實用資訊",
+    "excerpt": "賣車前查詢取消舊車保嘅手續，交收後保留紀錄同書面確認。",
+    "url": "/articles/motor-insurance-after-selling-car/",
+    "image": "/assets/carfi-motor-insurance-after-selling-car.png",
+    "imageAlt": "賣咗架車，舊車保要點樣收尾？（情境配圖）",
+    "width": 1672,
+    "height": 941
+  },
+  {
     "id": "SERVICE-20261024-02",
     "title": "買車保，唔止收到一份報價",
     "date": "2026-11-06",
@@ -99,7 +164,7 @@ export function publishedArticles(base, now) {
 }
 function card(a) {
   const e=k=>escapeHtml(a[k]), [y,m,d]=a.date.split("-");
-  return '<article class="news-card"><a class="news-picture" href="'+e("url")+'"><img src="'+e("image")+'" alt="'+e("imageAlt")+'" width="1254" height="1254" loading="lazy"></a><div class="news-copy"><p class="news-meta"><span>'+e("category")+'</span><time datetime="'+e("date")+'">'+y+'年'+Number(m)+'月'+Number(d)+'日</time></p><h3><a href="'+e("url")+'">'+e("title")+'</a></h3><p>'+e("excerpt")+'</p><a class="text-link" href="'+e("url")+'">閱讀全文 →</a></div></article>';
+  return '<article class="news-card"><a class="news-picture" href="'+e("url")+'"><img src="'+e("image")+'" alt="'+e("imageAlt")+'" width="'+(a.width||1254)+'" height="'+(a.height||1254)+'" loading="lazy"></a><div class="news-copy"><p class="news-meta"><span>'+e("category")+'</span><time datetime="'+e("date")+'">'+y+'年'+Number(m)+'月'+Number(d)+'日</time></p><h3><a href="'+e("url")+'">'+e("title")+'</a></h3><p>'+e("excerpt")+'</p><a class="text-link" href="'+e("url")+'">閱讀全文 →</a></div></article>';
 }
 function response(body,original,request,extra={}) {
  const headers=new Headers(original?.headers);
