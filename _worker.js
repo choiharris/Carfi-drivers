@@ -1,6 +1,19 @@
 // Approved November 6–13 publication schedule. All times include the HK offset.
 // No client parameter can override the server publication clock.
 const SCHEDULED = [
+{
+  "id": "CF-20261221-10-V1-01",
+  "title": "電動車充電器整壞咗，應該睇車保定家居保？",
+  "date": "2026-12-22",
+  "publishAt": "2026-12-22T09:00:00+08:00",
+  "category": "車保實用資訊",
+  "excerpt": "屋企車位裝咗充電器，見到保單寫「電動車保障」，唔代表部充電器一併受保。",
+  "url": "/articles/ev-charger-insurance-questions/",
+  "image": "/assets/carfi-ev-charger-insurance-questions.jpg",
+  "imageAlt": "電動車充電器整壞咗，應該睇車保定家居保？（情境配圖）",
+  "width": 1440,
+  "height": 960
+},
   {
     "id": "CF-20261208-01",
     "title": "暴雨後架車浸過水，報車保前要記低咩？",
