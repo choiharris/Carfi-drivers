@@ -2,6 +2,19 @@
 // No client parameter can override the server publication clock.
 const SCHEDULED = [
 {
+  "id": "CF-20261221-10-V1-02",
+  "title": "屋企多咗一個人長揸，車保續保要改咩？",
+  "date": "2026-12-23",
+  "publishAt": "2026-12-23T09:00:00+08:00",
+  "category": "車保實用資訊",
+  "excerpt": "架車原本你揸得最多，之後變成伴侶日日用，或者仔女出咗牌開始每星期揸幾日。",
+  "url": "/articles/family-regular-driver-policy-update/",
+  "image": "/assets/carfi-family-regular-driver-policy-update.jpg",
+  "imageAlt": "屋企多咗一個人長揸，車保續保要改咩？（情境配圖）",
+  "width": 1440,
+  "height": 960
+},
+{
   "id": "CF-20261221-10-V1-01",
   "title": "電動車充電器整壞咗，應該睇車保定家居保？",
   "date": "2026-12-22",
