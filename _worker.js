@@ -2,6 +2,19 @@
 // No client parameter can override the server publication clock.
 const SCHEDULED = [
 {
+  "id": "CF-20261221-10-V1-03",
+  "title": "換擋風玻璃，報價有冇包鏡頭校準？",
+  "date": "2026-12-24",
+  "publishAt": "2026-12-24T09:00:00+08:00",
+  "category": "車保實用資訊",
+  "excerpt": "兩張換玻璃報價差一截，未必係同一件工。",
+  "url": "/articles/windscreen-replacement-camera-calibration/",
+  "image": "/assets/carfi-windscreen-replacement-camera-calibration.jpg",
+  "imageAlt": "換擋風玻璃，報價有冇包鏡頭校準？（情境配圖）",
+  "width": 1440,
+  "height": 960
+},
+{
   "id": "CF-20261221-10-V1-02",
   "title": "屋企多咗一個人長揸，車保續保要改咩？",
   "date": "2026-12-23",
