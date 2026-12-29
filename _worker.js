@@ -2,6 +2,19 @@
 // No client parameter can override the server publication clock.
 const SCHEDULED = [
 {
+  "id": "CF-20261221-10-V1-06",
+  "title": "輕型貨車開始送貨，車保要對清楚邊幾樣？",
+  "date": "2026-12-29",
+  "publishAt": "2026-12-29T09:00:00+08:00",
+  "category": "車保實用資訊",
+  "excerpt": "架輕型貨車本身主要自己用，最近開始幫公司送貨，或者接收費運輸？登記類別同保單准許用途係兩回事。",
+  "url": "/articles/light-goods-vehicle-change-of-use/",
+  "image": "/assets/carfi-light-goods-vehicle-change-of-use.jpg",
+  "imageAlt": "輕型貨車開始送貨，車保要對清楚邊幾樣？（情境配圖）",
+  "width": 1440,
+  "height": 960
+},
+{
   "id": "CF-20261221-10-V1-05",
   "title": "轉車保嗰陣，無索償折扣證明要點準備？",
   "date": "2026-12-28",
