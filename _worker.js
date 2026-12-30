@@ -2,6 +2,19 @@
 // No client parameter can override the server publication clock.
 const SCHEDULED = [
 {
+  "id": "CF-20261221-10-V1-07",
+  "title": "撞完車想自費整，仲要唔要通知保險公司？",
+  "date": "2026-12-30",
+  "publishAt": "2026-12-30T09:00:00+08:00",
+  "category": "車保實用資訊",
+  "excerpt": "兩架車輕輕碰一碰，你諗住自己畀錢整。",
+  "url": "/articles/motor-accident-notice-without-claim/",
+  "image": "/assets/carfi-motor-accident-notice-without-claim.jpg",
+  "imageAlt": "撞完車想自費整，仲要唔要通知保險公司？（情境配圖）",
+  "width": 1440,
+  "height": 960
+},
+{
   "id": "CF-20261221-10-V1-06",
   "title": "輕型貨車開始送貨，車保要對清楚邊幾樣？",
   "date": "2026-12-29",
