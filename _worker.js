@@ -2,6 +2,19 @@
 // No client parameter can override the server publication clock.
 const SCHEDULED = [
 {
+  "id": "CF-20261221-10-V1-08",
+  "title": "車房話「可能全損」，點樣睇保險估值？",
+  "date": "2026-12-31",
+  "publishAt": "2026-12-31T09:00:00+08:00",
+  "category": "車保實用資訊",
+  "excerpt": "撞到維修估價好高，車房話可能全損？維修估價講整車要幾多；保險評估由承保公司按條款處理。",
+  "url": "/articles/motor-total-loss-valuation-checklist/",
+  "image": "/assets/carfi-motor-total-loss-valuation-checklist.jpg",
+  "imageAlt": "車房話「可能全損」，點樣睇保險估值？（情境配圖）",
+  "width": 1440,
+  "height": 960
+},
+{
   "id": "CF-20261221-10-V1-07",
   "title": "撞完車想自費整，仲要唔要通知保險公司？",
   "date": "2026-12-30",
